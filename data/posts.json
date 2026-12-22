@@ -1,33 +1,141 @@
 [
- {"slug":"2024-yks-tercih-donemi-istatistik-bolumleri","id":"a28bdceb7c25","title":"2024 YKS Tercih Dönemi — İstatistik Bölümleri","date":"2024-07-25","lang":"TR","categories":["career","statistics"],
-  "url":"https://medium.com/p/a28bdceb7c25",
-  "en":"A guide to statistics departments in Türkiye (ODTÜ, YTÜ, Hacettepe, Ankara, Gazi) and the path I took myself.",
-  "tr":"Türkiye'deki istatistik bölümleri (ODTÜ, YTÜ, Hacettepe, Ankara, Gazi) üzerine bir rehber ve benim izlediğim yol."},
- {"slug":"veri-turleri-ve-veri-toplama-yontemleri","id":"ad1ab1b635d3","title":"Veri Türleri ve Veri Toplama Yöntemleri","date":"2024-03-13","lang":"TR","categories":["statistics","lesson notes"],
-  "url":"https://medium.com/p/ad1ab1b635d3",
-  "en":"Types of data and the main ways to collect them.","tr":"Veri türleri ve temel veri toplama yöntemleri."},
- {"slug":"istatistikte-temel-kavramlar","id":"b494426e427c","title":"İstatistikte Temel Kavramlar","date":"2024-02-01","lang":"TR","categories":["statistics","lesson notes"],
-  "url":"https://medium.com/p/b494426e427c",
-  "en":"The basic concepts you need before you start with statistics.","tr":"İstatistiğe başlamadan önce bilmeniz gereken temel kavramlar."},
- {"slug":"bollinger-bantlari","id":"5d04d3a3eef8","title":"Bollinger Bantları Nedir, Nerelerde Kullanılır ve Hangi Aşamalardan Oluşur?","date":"2023-04-18","lang":"TR","categories":["finance","time series"],
-  "url":"https://medium.com/p/5d04d3a3eef8",
-  "en":"What Bollinger bands are, where they are used and how they are built.","tr":"Bollinger bantları nedir, nerelerde kullanılır ve nasıl oluşturulur?"},
- {"slug":"dr-phil-stutz-gorsel-terapi-modeli","id":"7f1bc02af5a1","title":"Dr. Phil Stutz Görsel Terapi Modeli","date":"2023-01-11","lang":"TR","categories":["personal growth"],
-  "url":"https://medium.com/p/7f1bc02af5a1",
-  "en":"Notes on Dr Phil Stutz's visual therapy model.","tr":"Dr. Phil Stutz'un görsel terapi modeli üzerine notlar."},
- {"slug":"ai-ml-oil-gas-industry","id":"4195a49ca914","title":"How AI/ML Can Help Companies in the Oil & Gas Industry","date":"2022-11-14","lang":"EN","categories":["machine learning","industry"],
-  "url":"https://medium.com/p/4195a49ca914",
-  "en":"Where artificial intelligence and machine learning can help oil and gas companies.","tr":"Yapay zekâ ve makine öğrenmesinin petrol ve gaz şirketlerine katkıları."},
- {"slug":"veri-bilimine-baslarken","id":"7133791409ca","title":"Veri Bilimine Başlarken: Kendi Kendine Çalışma mı, Eğitim Kampları mı?","date":"2021-08-31","lang":"TR","categories":["career","data science"],
-  "url":"https://medium.com/p/7133791409ca",
-  "en":"Starting in data science: self-study or bootcamps?","tr":"Veri bilimine başlarken: kendi kendine çalışma mı, eğitim kampları mı?"},
- {"slug":"makine-ogrenmesi-ii","id":"f88ddc550374","title":"Makine Öğrenmesi II","date":"2021-05-07","lang":"TR","categories":["machine learning","lesson notes"],
-  "url":"https://medium.com/p/f88ddc550374",
-  "en":"Machine learning, part two.","tr":"Makine öğrenmesi serisinin ikinci bölümü."},
- {"slug":"anti-money-laundering-software","id":"96fca483a58c","title":"Anti-Money Laundering (AML) Software","date":"2021-04-01","lang":"EN","categories":["analytics","industry"],
-  "url":"https://medium.com/p/96fca483a58c",
-  "en":"What anti-money laundering software does and how analytics supports it.","tr":"Kara para aklamayı önleme (AML) yazılımları ve analitiğin rolü."},
- {"slug":"makine-ogrenmesi-i","id":"4a2be5cf1cf9","title":"Makine Öğrenmesi I","date":"2021-02-27","lang":"TR","categories":["machine learning","lesson notes"],
-  "url":"https://medium.com/p/4a2be5cf1cf9",
-  "en":"An introduction to machine learning.","tr":"Makine öğrenmesine giriş."}
+ {
+  "slug": "2024-yks-tercih-donemi-istatistik-bolumleri",
+  "id": "a28bdceb7c25",
+  "title": "2024 YKS Tercih Dönemi — İstatistik Bölümleri",
+  "date": "2024-07-25",
+  "lang": "TR",
+  "categories": [
+   "career",
+   "statistics"
+  ],
+  "url": "https://medium.com/p/a28bdceb7c25",
+  "en": "A guide to statistics departments in Türkiye (ODTÜ, YTÜ, Hacettepe, Ankara, Gazi) and the path I took myself.",
+  "tr": "Türkiye'deki istatistik bölümleri (ODTÜ, YTÜ, Hacettepe, Ankara, Gazi) üzerine bir rehber ve benim izlediğim yol."
+ },
+ {
+  "slug": "veri-turleri-ve-veri-toplama-yontemleri",
+  "id": "ad1ab1b635d3",
+  "title": "Veri Türleri ve Veri Toplama Yöntemleri",
+  "date": "2024-03-13",
+  "lang": "TR",
+  "categories": [
+   "statistics",
+   "lesson notes"
+  ],
+  "url": "https://medium.com/p/ad1ab1b635d3",
+  "en": "Types of data and the main ways to collect them.",
+  "tr": "Veri türleri ve temel veri toplama yöntemleri."
+ },
+ {
+  "slug": "istatistikte-temel-kavramlar",
+  "id": "b494426e427c",
+  "title": "İstatistikte Temel Kavramlar",
+  "date": "2024-02-01",
+  "lang": "TR",
+  "categories": [
+   "statistics",
+   "lesson notes"
+  ],
+  "url": "https://medium.com/p/b494426e427c",
+  "en": "The basic concepts you need before you start with statistics.",
+  "tr": "İstatistiğe başlamadan önce bilmeniz gereken temel kavramlar."
+ },
+ {
+  "slug": "bollinger-bantlari",
+  "id": "5d04d3a3eef8",
+  "title": "Bollinger Bantları Nedir, Nerelerde Kullanılır ve Hangi Aşamalardan Oluşur?",
+  "date": "2023-04-18",
+  "lang": "TR",
+  "categories": [
+   "finance",
+   "time series"
+  ],
+  "url": "https://medium.com/p/5d04d3a3eef8",
+  "en": "What Bollinger bands are, where they are used and how they are built.",
+  "tr": "Bollinger bantları nedir, nerelerde kullanılır ve nasıl oluşturulur?"
+ },
+ {
+  "slug": "dr-phil-stutz-gorsel-terapi-modeli",
+  "id": "7f1bc02af5a1",
+  "title": "Dr. Phil Stutz Görsel Terapi Modeli",
+  "date": "2023-01-11",
+  "lang": "TR",
+  "categories": [
+   "personal growth"
+  ],
+  "url": "https://medium.com/p/7f1bc02af5a1",
+  "en": "Notes on Dr Phil Stutz's visual therapy model.",
+  "tr": "Dr. Phil Stutz'un görsel terapi modeli üzerine notlar."
+ },
+ {
+  "slug": "ai-ml-oil-gas-industry",
+  "id": "4195a49ca914",
+  "title": "How AI/ML Can Help Companies in the Oil & Gas Industry",
+  "date": "2022-11-14",
+  "lang": "EN",
+  "categories": [
+   "machine learning",
+   "industry"
+  ],
+  "url": "https://medium.com/p/4195a49ca914",
+  "en": "Where artificial intelligence and machine learning can help oil and gas companies.",
+  "tr": "Yapay zekâ ve makine öğrenmesinin petrol ve gaz şirketlerine katkıları."
+ },
+ {
+  "slug": "veri-bilimine-baslarken",
+  "id": "7133791409ca",
+  "title": "Veri Bilimine Başlarken: Kendi Kendine Çalışma mı, Eğitim Kampları mı?",
+  "date": "2021-08-31",
+  "lang": "TR",
+  "categories": [
+   "career",
+   "data science"
+  ],
+  "url": "https://medium.com/p/7133791409ca",
+  "en": "Starting in data science: self-study or bootcamps?",
+  "tr": "Veri bilimine başlarken: kendi kendine çalışma mı, eğitim kampları mı?"
+ },
+ {
+  "slug": "makine-ogrenmesi-ii",
+  "id": "f88ddc550374",
+  "title": "Makine Öğrenmesi II",
+  "date": "2021-05-07",
+  "lang": "TR",
+  "categories": [
+   "machine learning",
+   "lesson notes"
+  ],
+  "url": "https://medium.com/p/f88ddc550374",
+  "en": "Machine learning, part two.",
+  "tr": "Makine öğrenmesi serisinin ikinci bölümü."
+ },
+ {
+  "slug": "anti-money-laundering-software",
+  "id": "96fca483a58c",
+  "title": "Anti-Money Laundering (AML) Software",
+  "date": "2021-04-01",
+  "lang": "EN",
+  "categories": [
+   "analytics",
+   "industry"
+  ],
+  "url": "https://medium.com/p/96fca483a58c",
+  "en": "What anti-money laundering software does and how analytics supports it.",
+  "tr": "Kara para aklamayı önleme (AML) yazılımları ve analitiğin rolü."
+ },
+ {
+  "slug": "makine-ogrenmesi-i",
+  "id": "4a2be5cf1cf9",
+  "title": "Makine Öğrenmesi I",
+  "date": "2021-02-27",
+  "lang": "TR",
+  "categories": [
+   "machine learning",
+   "lesson notes"
+  ],
+  "url": "https://medium.com/p/4a2be5cf1cf9",
+  "en": "An introduction to machine learning.",
+  "tr": "Makine öğrenmesine giriş."
+ }
 ]
