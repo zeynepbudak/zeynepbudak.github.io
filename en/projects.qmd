@@ -1,0 +1,34 @@
+---
+title: "Data projects"
+subtitle: "Open projects on GitHub, with code, data sources and results"
+---
+
+Each project has a README in English that explains the question, the data, the method and the results.
+
+## Selected projects
+
+::: {.cards}
+<a href="https://github.com/zeynepbudak/telco_customer_churn"><span class="kind">Classification</span><h3>Customer churn prediction</h3><p>Predicts which telecom customers will leave.</p><small>Feature engineering · LightGBM · XGBoost · CatBoost</small></a>
+<a href="https://github.com/zeynepbudak/cltv_prediction"><span class="kind">Customer analytics</span><h3>Customer lifetime value</h3><p>Estimates the future value of each customer.</p><small>BG-NBD · Gamma-Gamma</small></a>
+<a href="https://github.com/zeynepbudak/transaction_count_forecasting"><span class="kind">Time series</span><h3>Transaction forecasting</h3><p>Forecasts daily transaction volume per merchant.</p><small>LightGBM · time series features</small></a>
+<a href="https://github.com/zeynepbudak/amazon_nlp"><span class="kind">NLP</span><h3>Amazon review sentiment</h3><p>Classifies the sentiment of product reviews.</p><small>Text preprocessing · logistic regression · random forest</small></a>
+<a href="https://github.com/zeynepbudak/hybrid_recommender"><span class="kind">Recommender</span><h3>Hybrid recommender</h3><p>Recommends movies to a given user.</p><small>User-based & item-based filtering</small></a>
+<a href="https://github.com/zeynepbudak/DCGAN"><span class="kind">Deep learning</span><h3>DCGAN on Fashion-MNIST</h3><p>Generates synthetic clothing images.</p><small>Deep convolutional GAN</small></a>
+:::
+
+## More projects
+
+::: {.cards}
+<a href="https://github.com/zeynepbudak/ab_test"><h3>A/B testing: bidding strategies</h3><small>Hypothesis testing</small></a>
+<a href="https://github.com/zeynepbudak/rfm"><h3>RFM customer segmentation</h3><small>Customer analytics</small></a>
+<a href="https://github.com/zeynepbudak/segmentation_with_unsupervised_learning"><h3>Segmentation with unsupervised learning</h3><small>K-means · hierarchical clustering</small></a>
+<a href="https://github.com/zeynepbudak/arl_recommender"><h3>Association rule recommender</h3><small>Apriori</small></a>
+<a href="https://github.com/zeynepbudak/house_price_prediction"><h3>House price prediction</h3><small>Regression</small></a>
+<a href="https://github.com/zeynepbudak/salary_prediction"><h3>Salary prediction</h3><small>Regression</small></a>
+<a href="https://github.com/zeynepbudak/diabetes"><h3>Diabetes prediction</h3><small>Classification</small></a>
+<a href="https://github.com/zeynepbudak/talent_scout_classification"><h3>Talent scout classification</h3><small>Classification</small></a>
+<a href="https://github.com/zeynepbudak/amazon_sorting_scoring"><h3>Rating & review sorting</h3><small>Bayesian average · Wilson score</small></a>
+<a href="https://github.com/zeynepbudak/sql_exercises"><h3>SQL exercises</h3><small>SQL</small></a>
+:::
+
+<p><a href="https://github.com/zeynepbudak">All repositories on GitHub →</a></p>

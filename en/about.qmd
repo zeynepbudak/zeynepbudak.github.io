@@ -1,0 +1,43 @@
+---
+title: "About & CV"
+subtitle: "(bio)statistician · data scientist · environmental exposures & multi-omics"
+---
+
+I studied statistics at Gazi University and I am now doing an MSc in Statistics at Hacettepe University. I am also a visiting student in Medical Biometry and Biostatistics at the University of Bremen. At BIPS, I work on the health effects of the environment.
+
+Before research, I worked in industry for several years. I was an analytical consultant and data scientist, I taught statistics at bootcamps and I created data science learning content. In 2025 I started **Zebu Digitals**, where I bring data, design and storytelling together.
+
+Outside work, I enjoy photography, video and travel.
+
+## Experience
+
+<ul class="tl">
+<li><div class="when">02/2026 – today<br>Bremen</div><div><h3>Student Assistant</h3><p class="org">BIPS – Leibniz Institute for Prevention Research and Epidemiology</p><p>DataNord-HealthyPlanet project with Dr Rajini Nagrani. I process satellite raster data, compute buffer-based exposure estimates and link them to the IDEFICS / I.Family cohorts. Analysis in R and literature research.</p></div></li>
+<li><div class="when">01/2025 – today</div><div><h3>Founder & Creative Strategist</h3><p class="org">Zebu Digitals</p><p>Creative studio for statistics lessons and consulting, digital products, design and social media content.</p></div></li>
+<li><div class="when">01/2023 – 08/2023</div><div><h3>Data Scientist & Content Creator</h3><p class="org">Aigoritma</p><p>Data science projects, product documentation and learning content.</p></div></li>
+<li><div class="when">07/2021 – 09/2022<br>Istanbul</div><div><h3>Analytical Consultant & Data Scientist</h3><p class="org">Kafein Technology Solutions</p><p>Analytics and machine learning projects for clients with SAS and SAS Viya.</p></div></li>
+<li><div class="when">05/2021 – 03/2022</div><div><h3>Data Scientist & Content Creator</h3><p class="org">Miuul</p><p>Data science learning content and projects.</p></div></li>
+</ul>
+
+## Education
+
+<ul class="tl">
+<li><div class="when">2025 – today</div><div><h3>MSc Medical Biometry and Biostatistics (visiting student)</h3><p class="org">University of Bremen, Germany</p></div></li>
+<li><div class="when">2024 – today</div><div><h3>MSc Statistics</h3><p class="org">Hacettepe University, Ankara</p><p>Thesis: <em>Comparison of Statistical Methods for Multi-Omics Data Integration: Prediction of Pathological Lymph Node Involvement in Head and Neck Squamous Cell Carcinoma</em>. Supervisors: Prof. Dr. Cem Kadılar and Dr Ronja Foraita (BIPS).</p></div></li>
+<li><div class="when">2014 – 2019</div><div><h3>BSc Statistics</h3><p class="org">Gazi University, Ankara</p></div></li>
+</ul>
+
+## Skills
+
+::: {.cards}
+<div><h3>Tools</h3><p>R, Python, SQL, SAS, IBM SPSS, Power BI, Git, Quarto</p></div>
+<div><h3>Statistics</h3><p>Regression and penalised models, hypothesis testing, A/B testing, resampling and validation, calibration</p></div>
+<div><h3>Domains</h3><p>Environmental epidemiology, geospatial exposure assessment, multi-omics, customer analytics</p></div>
+<div><h3>Languages</h3><p>Turkish (native), English (fluent), German (A2)</p></div>
+:::
+
+<div class="callout-zb">
+
+**Full CV:** You can request my full CV by [email](contact.qmd). You can also find me on [LinkedIn](https://www.linkedin.com/in/zeynepbudak/) and [ORCID](https://orcid.org/0000-0001-9620-3897).
+
+</div>

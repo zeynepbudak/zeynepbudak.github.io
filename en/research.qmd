@@ -1,0 +1,41 @@
+---
+title: "Research"
+subtitle: "Environmental epidemiology, exposure assessment and multi-omics"
+---
+
+My research is about **how the world around us affects health**, and about choosing the right statistical method for complex data.
+
+## Environmental exposures at BIPS
+
+In the **DataNord-HealthyPlanet** project at the Leibniz Institute for Prevention Research and Epidemiology (BIPS), I work with Dr Rajini Nagrani. We study how air pollution, green and blue space and temperature affect health.
+
+- I process **satellite raster data** for Europe.
+- I compute **buffer-based exposure estimates** around participants' homes.
+- I link these estimates to the **IDEFICS / I.Family** cohorts of children and families.
+- I analyse the data in R and do literature research.
+
+## MSc thesis {#msc-thesis}
+
+**Comparison of Statistical Methods for Multi-Omics Data Integration: Prediction of Pathological Lymph Node Involvement in Head and Neck Squamous Cell Carcinoma**
+
+Hacettepe University, Department of Statistics. Supervisors: Prof. Dr. Cem Kadılar and Dr Ronja Foraita.
+
+I compare three ways of combining gene expression, DNA methylation and protein data with clinical information from TCGA:
+
+::: {.cards}
+<div><h3>Elastic net</h3><p>A penalised regression model on all data blocks together.</p></div>
+<div><h3>BlockForest</h3><p>A random forest that treats each data block separately.</p></div>
+<div><h3>DIABLO</h3><p>A multi-block method from the mixOmics family that looks for shared structure.</p></div>
+:::
+
+The design uses repeated train–test splits with no information leakage. I evaluate discrimination, calibration, feature stability and batch effects.
+
+<p class="meta">The thesis is still in progress, so results are not shared here yet. The analysis code is available on request.</p>
+
+## Research interests
+
+<ul class="tags"><li>environmental epidemiology</li><li>exposure assessment</li><li>geospatial data</li><li>multi-omics</li><li>penalised regression</li><li>model validation</li><li>calibration</li><li>reproducible research</li></ul>
+
+## Links
+
+[ORCID 0000-0001-9620-3897](https://orcid.org/0000-0001-9620-3897) · [GitHub](https://github.com/zeynepbudak) · [LinkedIn](https://www.linkedin.com/in/zeynepbudak/)

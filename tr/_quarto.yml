@@ -1,0 +1,69 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "img/*"
+
+lang: tr
+
+website:
+  title: "Zeynep Budak Yılmaz"
+  description: "Biyoistatistikçi, veri bilimci ve Zebu Digitals'ın kurucusu."
+  favicon: img/favicon.svg
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: "Ana sayfa"
+      - href: about.qmd
+        text: "Hakkımda & CV"
+      - href: research.qmd
+        text: "Araştırma"
+      - text: "Çalışmalar"
+        menu:
+          - href: experience.qmd
+            text: "Sektör deneyimi"
+          - href: projects.qmd
+            text: "Veri projeleri"
+          - href: content.qmd
+            text: "İçerik & sosyal medya"
+      - href: services.qmd
+        text: "Hizmetler"
+      - href: lessons/index.qmd
+        text: "Dersler"
+      - href: blog/index.qmd
+        text: "Blog"
+      - href: contact.qmd
+        text: "İletişim"
+    right:
+      - text: "EN"
+        href: "#lang"
+        aria-label: "English"
+  page-footer:
+    left: "© 2026 Zeynep Budak Yılmaz"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/zeynepbudak/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/zeynepbudak
+        aria-label: GitHub
+      - icon: medium
+        href: https://zeynepbudakyilmaz.medium.com/
+        aria-label: Medium
+      - icon: instagram
+        href: https://www.instagram.com/zebudigitals/
+        aria-label: Instagram
+      - icon: youtube
+        href: https://www.youtube.com/@zeynepbudakyilmaz
+        aria-label: YouTube
+
+format:
+  html:
+    theme: [cosmo, ../shared/theme.scss]
+    toc: false
+    include-after-body: ../shared/lang.html
+    link-external-newwindow: true
+    html-math-method: plain
+    anchor-sections: false

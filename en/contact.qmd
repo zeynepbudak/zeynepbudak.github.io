@@ -1,0 +1,24 @@
+---
+title: "Contact"
+subtitle: "For lessons, analysis, collaboration or just a question"
+---
+
+The easiest way to reach me is by email.
+
+<div class="btns"><a class="main" href="mailto:digitalszebu@gmail.com">digitalszebu@gmail.com</a><a href="https://www.linkedin.com/in/zeynepbudak/">LinkedIn</a></div>
+
+## Find me online
+
+::: {.cards}
+<a href="https://www.linkedin.com/in/zeynepbudak/"><span class="kind">Professional</span><h3>LinkedIn</h3></a>
+<a href="https://github.com/zeynepbudak"><span class="kind">Code</span><h3>GitHub</h3></a>
+<a href="https://www.kaggle.com/zeynepbudak"><span class="kind">Code</span><h3>Kaggle</h3></a>
+<a href="https://orcid.org/0000-0001-9620-3897"><span class="kind">Research</span><h3>ORCID</h3></a>
+<a href="https://zeynepbudakyilmaz.medium.com/"><span class="kind">Writing</span><h3>Medium</h3></a>
+<a href="https://www.youtube.com/@zeynepbudakyilmaz"><span class="kind">Video</span><h3>YouTube</h3></a>
+<a href="https://www.instagram.com/zebudigitals/"><span class="kind">Zebu Digitals</span><h3>Instagram</h3></a>
+<a href="https://www.tiktok.com/@zebudigitals"><span class="kind">Zebu Digitals</span><h3>TikTok</h3></a>
+<a href="https://x.com/zeynepbudakylmz"><span class="kind">Social</span><h3>X</h3></a>
+<a href="https://open.spotify.com/user/z.budak.zb"><span class="kind">Music</span><h3>Spotify</h3></a>
+<a href="https://buymeacoffee.com/zeynepbudak"><span class="kind">Support</span><h3>Buy me a coffee</h3></a>
+:::

@@ -1,0 +1,21 @@
+---
+title: "Hizmetler"
+subtitle: "Zebu Digitals – bilginin tasarımla, stratejinin hikâyeyle buluştuğu yer"
+---
+
+Zebu Digitals benim yaratıcı stüdyom. Tek başıma çalıştığım için her zaman doğrudan benimle konuşursunuz. Mor hayal gücünü, sarı enerjiyi temsil ediyor – her projeye katmaya çalıştığım iki şey.
+
+::: {.cards}
+<div><span class="kind">01</span><h3>Koçluk, ders & danışmanlık</h3><p>İstatistik ve veri biliminde birebir ya da atölye şeklinde online dersler. Veri alanına yeni başlayanlar için kariyer koçluğu. Ekipler için danışmanlık ve eğitim.</p></div>
+<div><span class="kind">02</span><h3>İstatistiksel analiz & raporlama</h3><p><b>Akademik:</b> tez çalışmalarına destek – yöntem, hipotez testleri, regresyon, ANOVA, veri temizleme, görselleştirme ve yorumlama; SPSS, R ya da Python ile.</p><p><b>İş dünyası:</b> tanımlayıcı ve tahmine dayalı analizler, Power BI, Tableau ya da Excel ile gösterge panelleri ve özel raporlar.</p></div>
+<div><span class="kind">03</span><h3>Dijital ürünler & tasarım</h3><p>Web sitesi ve marka kimliği, Notion ve Canva şablonları, planlayıcılar, özet kartları (cheat sheet) ve verimlilik setleri.</p></div>
+<div><span class="kind">04</span><h3>İçerik & sosyal medya</h3><p>Reels, video, animasyon ve UGC. Sosyal medya hesap yönetimi ve markalar için görsel setler.</p></div>
+:::
+
+## Nasıl çalışıyoruz
+
+1. **Bana yazın** ve neye ihtiyacınız olduğunu kısaca anlatın.
+2. **Kapsam, süre ve ücret** üzerinde anlaşalım.
+3. **Birlikte çalışalım**; iş bitene kadar kısa güncellemeler paylaşırım.
+
+<div class="btns"><a class="main" href="contact.qmd">Teklif isteyin</a><a href="lessons/index.qmd#private-lessons">Özel dersler</a></div>

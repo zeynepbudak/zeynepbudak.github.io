@@ -1,0 +1,33 @@
+---
+title: "İçerik & sosyal medya"
+subtitle: "Animasyon, video ve sosyal medya çalışmaları"
+---
+
+Teknik fikirleri sade görsellerle anlatmayı seviyorum. Veri bilimi videoları için animasyonlar, markalar için ürün videoları ve sosyal medya hesapları için içerikler hazırladım.
+
+## Veri bilimi videoları için animasyonlar
+
+Mısra Turp'un veri bilimi YouTube kanalındaki videolar için animasyonlar hazırladım. ([LinkedIn gönderisi](https://www.linkedin.com/posts/zeynepbudak_datascience-artificialintelligence-machinelearning-activity-7046530371068280832-RC38/))
+
+::: {.cards}
+<a href="https://www.youtube.com/watch?v=G2iVj7WKDFk"><span class="kind">▶ YouTube · EN</span><h3>Quick explanation: One-hot encoding</h3></a>
+<a href="https://www.youtube.com/watch?v=UnUv9DqK1SA"><span class="kind">▶ YouTube · EN</span><h3>Python vs. R comparison</h3></a>
+<a href="https://www.youtube.com/watch?v=bUSXh45g4Zw"><span class="kind">▶ YouTube · EN</span><h3>Data visualization libraries for Python</h3></a>
+<a href="https://www.youtube.com/watch?v=HRUBbu1eXq4"><span class="kind">▶ YouTube · EN</span><h3>Key concepts and techniques for NLP</h3></a>
+:::
+
+## Müşteri çalışmaları
+
+::: {.cards}
+<a href="https://guncedasci.com"><span class="kind">Web sitesi & içerik</span><h3>Nehir Günce Daşcı</h3><p>Dijital ürünler ve Etsy'de satış üzerine web sitesi ve sosyal medya içerikleri.</p></a>
+:::
+
+## Zebu Digitals'ı takip edin
+
+::: {.cards}
+<a href="https://www.instagram.com/zebudigitals/"><span class="kind">Instagram</span><h3>@zebudigitals</h3></a>
+<a href="https://www.tiktok.com/@zebudigitals"><span class="kind">TikTok</span><h3>@zebudigitals</h3></a>
+<a href="https://www.youtube.com/@zeynepbudakyilmaz"><span class="kind">YouTube</span><h3>@zeynepbudakyilmaz</h3></a>
+:::
+
+Markanız için böyle içerikler mi istiyorsunuz? [Hizmetler](services.qmd) sayfasına göz atın.

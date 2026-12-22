@@ -1,0 +1,22 @@
+---
+title: "Sektör deneyimi"
+subtitle: "Özel sektörde danışmanlık, veri bilimi ve eğitim"
+---
+
+Araştırmaya geçmeden önce birkaç yıl sektörde çalıştım. Bu yıllar bana veriyi karara nasıl dönüştüreceğimi ve istatistiği her gün kullanmayan insanlara nasıl anlatacağımı öğretti.
+
+::: {.cards}
+<div><span class="kind">2021 – 2022 · İstanbul</span><h3>Kafein Teknoloji Çözümleri</h3><p>Analitik danışman ve veri bilimci. SAS ve SAS Viya ile müşterilere yönelik analitik ve makine öğrenmesi projeleri.</p></div>
+<div><span class="kind">2023</span><h3>Aigoritma</h3><p>Veri bilimci ve içerik üreticisi. Kod yazmadan makine öğrenmesi yapılan ML Studio aracının dokümantasyonunu yazdım ve eğitim içerikleri hazırladım.</p><p><a href="https://aigoritma.notion.site/ML-Studio-Documentation-4be1831b10674a72bec058fe1e535828">ML Studio dokümantasyonu →</a></p></div>
+<div><span class="kind">2021 – 2022</span><h3>Miuul</h3><p>Veri bilimci ve içerik üreticisi. Öğrenciler için veri bilimi eğitim içerikleri ve projeleri.</p></div>
+<div><span class="kind">2021 · Azerbaycan</span><h3>Datalent eğitim kampı</h3><p>Bir veri bilimi eğitim kampının istatistik modülünü verdim.</p><p><a href="https://www.linkedin.com/posts/zeynepbudak_datasciencebootcamp-statistics-datasciencebootcamp-activity-6844562245146562561-jjEh/">LinkedIn gönderisi →</a></p></div>
+:::
+
+## Sektörden getirdiklerim
+
+- İşletmelerin gerçekten kullanabileceği modeller kurmak: müşteri kaybı, müşteri değeri, tahminleme, öneri sistemleri.
+- Müşterilerle çalışmak: önce soruyu anlamak, sonra yöntemi seçmek.
+- Power BI, SAS Viya ve Excel ile raporlama ve gösterge panelleri.
+- Sonuçları Türkçe ve İngilizce, sade bir dille anlatmak.
+
+Bu yöntemlerin birçoğunun kodlarını [veri projeleri](projects.qmd) sayfasında bulabilirsiniz.

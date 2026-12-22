@@ -1,0 +1,21 @@
+---
+title: "Services"
+subtitle: "Zebu Digitals – where knowledge meets design, and strategy meets storytelling"
+---
+
+Zebu Digitals is my creative studio. I work alone, so you always talk directly with me. Purple stands for imagination and yellow for energy – the two things I try to bring to every project.
+
+::: {.cards}
+<div><span class="kind">01</span><h3>Coaching, lessons & consulting</h3><p>Online lessons in statistics and data science, one-to-one or as workshops. Career coaching for people starting in data. Consulting and training for teams.</p></div>
+<div><span class="kind">02</span><h3>Statistical analysis & reporting</h3><p><b>Academic:</b> support for theses and dissertations – methodology, hypothesis testing, regression, ANOVA, data cleaning, visualisation and interpretation in SPSS, R or Python.</p><p><b>Business:</b> descriptive and predictive analysis, dashboards in Power BI, Tableau or Excel, and custom reports.</p></div>
+<div><span class="kind">03</span><h3>Digital products & design</h3><p>Websites and branding, Notion and Canva templates, planners, cheat sheets and productivity kits.</p></div>
+<div><span class="kind">04</span><h3>Content & social media</h3><p>Reels, videos, animations and UGC. Social media account management and visual kits for brands.</p></div>
+:::
+
+## How it works
+
+1. **Write to me** with a short description of what you need.
+2. **We agree** on the scope, the timeline and the price.
+3. **We work together** with short updates until the work is done.
+
+<div class="btns"><a class="main" href="contact.qmd">Ask for an offer</a><a href="lessons/index.qmd#private-lessons">Private lessons</a></div>

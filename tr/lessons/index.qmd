@@ -1,0 +1,54 @@
+---
+title: "Dersler"
+subtitle: "İstatistik ve veri bilimini adım adım öğrenin"
+---
+
+Eğitim kamplarında istatistik dersi verdim, eğitim içerikleri hazırladım ve özel dersler verdim. Burada ücretsiz ders notlarını, video dersleri, özel dersleri ve dijital ürünleri bulabilirsiniz.
+
+::: {.pillars}
+<a href="#free-notes"><h3>Ücretsiz ders notları</h3><p>Temel istatistik ve makine öğrenmesi konularında kısa notlar.</p></a>
+<a href="#video-lessons"><h3>Video dersler</h3><p>Her seferinde tek bir fikri anlatan kısa videolar.</p></a>
+<a href="#private-lessons"><h3>Özel dersler</h3><p>Birebir online dersler ve atölyeler.</p></a>
+:::
+
+## Ücretsiz ders notları {#free-notes}
+
+İstatistiğe yeni başlıyorsanız buradan başlayın.
+
+::: {.cards}
+<a href="../blog/posts/istatistikte-temel-kavramlar.qmd"><span class="kind">İstatistik 1</span><h3>İstatistikte temel kavramlar</h3><p>İstatistiğin temel kavramları.</p></a>
+<a href="../blog/posts/veri-turleri-ve-veri-toplama-yontemleri.qmd"><span class="kind">İstatistik 2</span><h3>Veri türleri ve veri toplama yöntemleri</h3><p>Veri türleri ve verinin nasıl toplandığı.</p></a>
+<a href="../blog/posts/makine-ogrenmesi-i.qmd"><span class="kind">Makine öğrenmesi 1</span><h3>Makine öğrenmesi I</h3><p>Makine öğrenmesine giriş.</p></a>
+<a href="../blog/posts/makine-ogrenmesi-ii.qmd"><span class="kind">Makine öğrenmesi 2</span><h3>Makine öğrenmesi II</h3><p>Serinin ikinci bölümü.</p></a>
+<a href="../blog/posts/bollinger-bantlari.qmd"><span class="kind">Finans</span><h3>Bollinger bantları</h3><p>Bollinger bantları nedir ve nasıl oluşturulur?</p></a>
+<a href="../blog/posts/veri-bilimine-baslarken.qmd"><span class="kind">Kariyer</span><h3>Veri bilimine başlarken</h3><p>Kendi kendine çalışma mı, eğitim kampı mı?</p></a>
+:::
+
+Gerçek kodlarla pratik yapmak mı istiyorsunuz? Her [veri projesinde](../projects.qmd) çalıştırabileceğiniz kodlar var.
+
+## Video dersler {#video-lessons}
+
+<div class="empty">
+
+Yeni video dersler hazırlanıyor. İlk siz izlemek için [YouTube kanalıma](https://www.youtube.com/@zeynepbudakyilmaz) abone olun.
+
+</div>
+
+## Özel dersler {#private-lessons}
+
+::: {.cards}
+<div><h3>Kimler için</h3><p>Üniversite öğrencileri, tez yazanlar ve veriyle çalışmaya başlayan profesyoneller.</p></div>
+<div><h3>Konular</h3><p>Tanımlayıcı istatistik, olasılık, hipotez testleri, regresyon, ANOVA, R, Python, SPSS, makine öğrenmesine giriş.</p></div>
+<div><h3>Biçim</h3><p>Online; birebir ya da küçük gruplar halinde. Ekipler için atölyeler. Türkçe ya da İngilizce.</p></div>
+:::
+
+<div class="btns"><a class="main" href="../contact.qmd">Ders için yazın</a></div>
+
+## Dijital ürünler {#digital-products}
+
+Çalışmayı ve öğrenmeyi kolaylaştıran şablonlar, planlayıcılar ve özet kartları.
+
+::: {.cards}
+<div><span class="kind">Mağaza</span><h3>Etsy mağazası</h3><p>Notion ve Canva şablonları, planlayıcılar ve özet kartları.</p><p class="meta">Bağlantı yakında eklenecek.</p></div>
+<a href="https://buymeacoffee.com/zeynepbudak"><span class="kind">Destek</span><h3>Buy me a coffee</h3><p>Bir not işinize yaradı mı? Yeni ücretsiz içerikleri buradan destekleyebilirsiniz.</p></a>
+:::

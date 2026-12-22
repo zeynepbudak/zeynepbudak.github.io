@@ -1,0 +1,13 @@
+---
+title: "Blog"
+subtitle: "Notes on statistics, data science and career – most posts are in Turkish"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories]
+  feed: true
+---
+
+My posts were first published on [Medium](https://zeynepbudakyilmaz.medium.com/). You can now read them here as well.
