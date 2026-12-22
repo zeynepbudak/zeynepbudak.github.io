@@ -1,0 +1,69 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - "img/*"
+
+lang: en-US
+
+website:
+  title: "Zeynep Budak Yılmaz"
+  description: "Biostatistician, data scientist and founder of Zebu Digitals."
+  favicon: img/favicon.svg
+  page-navigation: false
+  back-to-top-navigation: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: "Home"
+      - href: about.qmd
+        text: "About & CV"
+      - href: research.qmd
+        text: "Research"
+      - text: "Work"
+        menu:
+          - href: experience.qmd
+            text: "Industry experience"
+          - href: projects.qmd
+            text: "Data projects"
+          - href: content.qmd
+            text: "Content & social media"
+      - href: services.qmd
+        text: "Services"
+      - href: lessons/index.qmd
+        text: "Lessons"
+      - href: blog/index.qmd
+        text: "Blog"
+      - href: contact.qmd
+        text: "Contact"
+    right:
+      - text: "TR"
+        href: "#lang"
+        aria-label: "Türkçe"
+  page-footer:
+    left: "© 2026 Zeynep Budak Yılmaz"
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/zeynepbudak/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/zeynepbudak
+        aria-label: GitHub
+      - icon: medium
+        href: https://zeynepbudakyilmaz.medium.com/
+        aria-label: Medium
+      - icon: instagram
+        href: https://www.instagram.com/zebudigitals/
+        aria-label: Instagram
+      - icon: youtube
+        href: https://www.youtube.com/@zeynepbudakyilmaz
+        aria-label: YouTube
+
+format:
+  html:
+    theme: [cosmo, ../shared/theme.scss]
+    toc: false
+    include-after-body: ../shared/lang.html
+    link-external-newwindow: true
+    html-math-method: plain
+    anchor-sections: false

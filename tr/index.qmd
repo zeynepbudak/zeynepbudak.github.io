@@ -1,0 +1,46 @@
+---
+pagetitle: "Zeynep Budak Yılmaz – biyoistatistikçi & veri bilimci"
+page-layout: full
+listing:
+  id: latest
+  contents: blog/posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description]
+---
+
+::: {.hero}
+::: {}
+<div class="display" role="heading" aria-level="1">İstatistik, veri ve <em>anlaşılır hikâyeler</em>.</div>
+<p class="role">Biyoistatistikçi ve veri bilimciyim. Çevrenin sağlığı nasıl etkilediğini araştırıyor, istatistik dersleri veriyor ve küçük bir yaratıcı stüdyo olan Zebu Digitals'ı yürütüyorum.</p>
+
+<p class="where">Bremen (Almanya) ve Ankara'dayım. Leibniz Önleme Araştırmaları ve Epidemiyoloji Enstitüsü'nde (BIPS) öğrenci asistanı, Hacettepe Üniversitesi'nde İstatistik yüksek lisans öğrencisiyim.</p>
+
+<div class="btns"><a class="main" href="services.qmd">Birlikte çalışalım</a><a href="lessons/index.qmd">Dersler</a><a href="about.qmd">Hakkımda & CV</a></div>
+:::
+:::
+
+## Neler yapıyorum
+
+::: {.pillars}
+<a href="research.qmd"><h3>İstatistik & araştırma</h3><p>Çevre epidemiyolojisi, uydu verisiyle maruziyet ölçümü ve çoklu omik veri entegrasyonu.</p></a>
+<a href="lessons/index.qmd"><h3>Eğitim</h3><p>İstatistik, R ve Python'da ücretsiz ders notları, video dersler ve özel dersler.</p></a>
+<a href="services.qmd"><h3>Zebu Digitals</h3><p>İstatistiksel analiz, danışmanlık, dijital ürünler, tasarım ve markalar için içerik.</p></a>
+:::
+
+## Öne çıkan çalışmalar
+
+::: {.cards}
+<a href="research.qmd"><span class="kind">Araştırma</span><h3>Kohort çalışmaları için maruziyet verisi</h3><p>Hava kirliliği, yeşil alan ve sıcaklık üzerine uydu verileri; BIPS'te Avrupa kohortlarıyla eşleştiriliyor.</p></a>
+<a href="research.qmd#msc-thesis"><span class="kind">Yüksek lisans tezi</span><h3>Çoklu omik veri entegrasyonu</h3><p>Baş-boyun kanserinde lenf nodu tutulumunu tahmin eden istatistiksel yöntemlerin karşılaştırılması.</p></a>
+<a href="projects.qmd"><span class="kind">Veri projeleri</span><h3>GitHub'daki açık projeler</h3><p>Müşteri kaybı tahmini, müşteri değeri, tahminleme, NLP, öneri sistemleri ve daha fazlası.</p></a>
+<a href="content.qmd"><span class="kind">İçerik</span><h3>Veri bilimi animasyonları</h3><p>Veri bilimi videoları için animasyonlar ve markalar için içerik.</p></a>
+:::
+
+## Blogdan son yazılar
+
+::: {#latest}
+:::
+
+<p><a href="blog/index.qmd">Tüm yazılar →</a></p>

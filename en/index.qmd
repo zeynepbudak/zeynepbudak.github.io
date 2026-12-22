@@ -1,0 +1,46 @@
+---
+pagetitle: "Zeynep Budak Yılmaz – biostatistician & data scientist"
+page-layout: full
+listing:
+  id: latest
+  contents: blog/posts
+  sort: "date desc"
+  type: default
+  max-items: 3
+  fields: [date, title, description]
+---
+
+::: {.hero}
+::: {}
+<div class="display" role="heading" aria-level="1">Statistics, data and <em>clear stories</em>.</div>
+<p class="role">I am a (bio)statistician and data scientist. I study how the environment affects health, I teach statistics, and I run Zebu Digitals, a small creative studio.</p>
+
+<p class="where">Based in Bremen, Germany and Ankara, Türkiye. Student assistant at the Leibniz Institute for Prevention Research and Epidemiology (BIPS), MSc student in Statistics at Hacettepe University.</p>
+
+<div class="btns"><a class="main" href="services.qmd">Work with me</a><a href="lessons/index.qmd">Lessons</a><a href="about.qmd">About & CV</a></div>
+:::
+:::
+
+## What I do
+
+::: {.pillars}
+<a href="research.qmd"><h3>Statistics & research</h3><p>Environmental epidemiology, exposure assessment with satellite data and multi-omics data integration.</p></a>
+<a href="lessons/index.qmd"><h3>Teaching</h3><p>Free lesson notes, video lessons and private lessons in statistics, R and Python.</p></a>
+<a href="services.qmd"><h3>Zebu Digitals</h3><p>Statistical analysis, consulting, digital products, design and content for brands.</p></a>
+:::
+
+## Selected work
+
+::: {.cards}
+<a href="research.qmd"><span class="kind">Research</span><h3>Exposure data for cohort studies</h3><p>Satellite data on air pollution, green space and temperature, linked to European cohorts at BIPS.</p></a>
+<a href="research.qmd#msc-thesis"><span class="kind">MSc thesis</span><h3>Multi-omics data integration</h3><p>Comparing statistical methods to predict lymph node involvement in head and neck cancer.</p></a>
+<a href="projects.qmd"><span class="kind">Data projects</span><h3>Open projects on GitHub</h3><p>Churn prediction, customer value, forecasting, NLP, recommender systems and more.</p></a>
+<a href="content.qmd"><span class="kind">Content</span><h3>Animated data science videos</h3><p>Animations for data science explainer videos and content for brands.</p></a>
+:::
+
+## Latest from the blog
+
+::: {#latest}
+:::
+
+<p><a href="blog/index.qmd">All posts →</a></p>

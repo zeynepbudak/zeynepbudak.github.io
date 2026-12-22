@@ -1,0 +1,33 @@
+---
+title: "Content & social media"
+subtitle: "Animation, video and social media work"
+---
+
+I like to explain technical ideas with simple visuals. I have made animations for data science videos, product videos for brands and content for social media accounts.
+
+## Animations for data science videos
+
+I created animations for videos on Mısra Turp's data science YouTube channel. ([LinkedIn post](https://www.linkedin.com/posts/zeynepbudak_datascience-artificialintelligence-machinelearning-activity-7046530371068280832-RC38/))
+
+::: {.cards}
+<a href="https://www.youtube.com/watch?v=G2iVj7WKDFk"><span class="kind">▶ YouTube</span><h3>Quick explanation: One-hot encoding</h3></a>
+<a href="https://www.youtube.com/watch?v=UnUv9DqK1SA"><span class="kind">▶ YouTube</span><h3>Python vs. R comparison</h3></a>
+<a href="https://www.youtube.com/watch?v=bUSXh45g4Zw"><span class="kind">▶ YouTube</span><h3>Data visualization libraries for Python</h3></a>
+<a href="https://www.youtube.com/watch?v=HRUBbu1eXq4"><span class="kind">▶ YouTube</span><h3>Key concepts and techniques for NLP</h3></a>
+:::
+
+## Client work
+
+::: {.cards}
+<a href="https://guncedasci.com"><span class="kind">Website & content</span><h3>Nehir Günce Daşcı</h3><p>Website and social media content about digital products and selling on Etsy.</p></a>
+:::
+
+## Follow Zebu Digitals
+
+::: {.cards}
+<a href="https://www.instagram.com/zebudigitals/"><span class="kind">Instagram</span><h3>@zebudigitals</h3></a>
+<a href="https://www.tiktok.com/@zebudigitals"><span class="kind">TikTok</span><h3>@zebudigitals</h3></a>
+<a href="https://www.youtube.com/@zeynepbudakyilmaz"><span class="kind">YouTube</span><h3>@zeynepbudakyilmaz</h3></a>
+:::
+
+Would you like content like this for your brand? See [services](services.qmd).

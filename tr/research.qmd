@@ -1,0 +1,41 @@
+---
+title: "Araştırma"
+subtitle: "Çevre epidemiyolojisi, maruziyet ölçümü ve çoklu omik"
+---
+
+Araştırmalarım **çevremizin sağlığımızı nasıl etkilediği** ve karmaşık veriler için doğru istatistiksel yöntemi seçmek üzerine.
+
+## BIPS'te çevresel maruziyetler
+
+Leibniz Önleme Araştırmaları ve Epidemiyoloji Enstitüsü'ndeki (BIPS) **DataNord-HealthyPlanet** projesinde Dr. Rajini Nagrani ile çalışıyorum. Hava kirliliği, yeşil ve mavi alanlar ve sıcaklığın sağlığı nasıl etkilediğini inceliyoruz.
+
+- Avrupa için **uydu raster verilerini** işliyorum.
+- Katılımcıların evleri çevresinde **tampon bölge temelli maruziyet tahminleri** hesaplıyorum.
+- Bu tahminleri çocuk ve ailelerden oluşan **IDEFICS / I.Family** kohortlarıyla eşleştiriyorum.
+- Verileri R ile analiz ediyor, literatür taraması yapıyorum.
+
+## Yüksek lisans tezi {#msc-thesis}
+
+**Comparison of Statistical Methods for Multi-Omics Data Integration: Prediction of Pathological Lymph Node Involvement in Head and Neck Squamous Cell Carcinoma**
+
+Hacettepe Üniversitesi, İstatistik Bölümü. Danışmanlar: Prof. Dr. Cem Kadılar ve Dr. Ronja Foraita.
+
+TCGA'dan alınan gen ifadesi, DNA metilasyonu ve protein verilerini klinik bilgilerle birleştirmenin üç yolunu karşılaştırıyorum:
+
+::: {.cards}
+<div><h3>Elastic net</h3><p>Tüm veri bloklarını birlikte kullanan cezalı regresyon modeli.</p></div>
+<div><h3>BlockForest</h3><p>Her veri bloğunu ayrı ele alan rastgele orman.</p></div>
+<div><h3>DIABLO</h3><p>mixOmics ailesinden, bloklar arasındaki ortak yapıyı arayan çok bloklu yöntem.</p></div>
+:::
+
+Tasarımda bilgi sızıntısı olmayan, tekrarlı eğitim–test ayrımları kullanılıyor. Ayırt edicilik, kalibrasyon, değişken kararlılığı ve batch etkilerini değerlendiriyorum.
+
+<p class="meta">Tez çalışması devam ettiği için sonuçlar henüz burada paylaşılmıyor. Analiz kodları talep üzerine paylaşılabilir.</p>
+
+## Araştırma ilgi alanları
+
+<ul class="tags"><li>çevre epidemiyolojisi</li><li>maruziyet ölçümü</li><li>coğrafi veri</li><li>çoklu omik</li><li>cezalı regresyon</li><li>model doğrulama</li><li>kalibrasyon</li><li>tekrarlanabilir araştırma</li></ul>
+
+## Bağlantılar
+
+[ORCID 0000-0001-9620-3897](https://orcid.org/0000-0001-9620-3897) · [GitHub](https://github.com/zeynepbudak) · [LinkedIn](https://www.linkedin.com/in/zeynepbudak/)

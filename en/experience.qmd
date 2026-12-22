@@ -1,0 +1,22 @@
+---
+title: "Industry experience"
+subtitle: "Consulting, data science and teaching in the private sector"
+---
+
+Before I moved into research, I worked for several years in industry. These years taught me how to turn data into decisions and how to explain statistics to people who do not use it every day.
+
+::: {.cards}
+<div><span class="kind">2021 – 2022 · Istanbul</span><h3>Kafein Technology Solutions</h3><p>Analytical consultant and data scientist. Analytics and machine learning projects for clients with SAS and SAS Viya.</p></div>
+<div><span class="kind">2023</span><h3>Aigoritma</h3><p>Data scientist and content creator. I wrote the documentation of ML Studio, a no-code machine learning tool, and created learning content.</p><p><a href="https://aigoritma.notion.site/ML-Studio-Documentation-4be1831b10674a72bec058fe1e535828">ML Studio documentation →</a></p></div>
+<div><span class="kind">2021 – 2022</span><h3>Miuul</h3><p>Data scientist and content creator. Data science learning content and projects for learners.</p></div>
+<div><span class="kind">2021 · Azerbaijan</span><h3>Datalent bootcamp</h3><p>I taught the statistics module of a data science bootcamp.</p><p><a href="https://www.linkedin.com/posts/zeynepbudak_datasciencebootcamp-statistics-datasciencebootcamp-activity-6844562245146562561-jjEh/">LinkedIn post →</a></p></div>
+:::
+
+## What I bring from industry
+
+- Building models that a business can actually use: churn, customer value, forecasting, recommendation.
+- Working with clients: understanding the question first, then choosing the method.
+- Reporting and dashboards in Power BI, SAS Viya and Excel.
+- Explaining results in plain language, in Turkish and English.
+
+See the code of many of these methods on the [data projects](projects.qmd) page.

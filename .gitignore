@@ -1,0 +1,8 @@
+_site/
+en/_site/
+tr/_site/
+.quarto/
+*/.quarto/
+# blog post pages are built from data/ by scripts/medium_import.py
+en/blog/posts/
+tr/blog/posts/

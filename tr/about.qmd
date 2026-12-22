@@ -1,0 +1,43 @@
+---
+title: "Hakkımda & CV"
+subtitle: "biyoistatistikçi · veri bilimci · çevresel maruziyetler & çoklu omik"
+---
+
+Gazi Üniversitesi'nde istatistik okudum, şimdi Hacettepe Üniversitesi'nde İstatistik yüksek lisansı yapıyorum. Ayrıca Bremen Üniversitesi'nde Tıbbi Biyometri ve Biyoistatistik programında misafir öğrenciyim. BIPS'te çevrenin sağlık üzerindeki etkileri üzerine çalışıyorum.
+
+Araştırmaya geçmeden önce birkaç yıl sektörde çalıştım. Analitik danışman ve veri bilimci olarak çalıştım, eğitim kamplarında istatistik dersi verdim ve veri bilimi eğitim içerikleri hazırladım. 2025'te veriyi, tasarımı ve hikâye anlatımını bir araya getirdiğim **Zebu Digitals**'ı kurdum.
+
+İş dışında fotoğraf, video ve seyahat ile ilgileniyorum.
+
+## Deneyim
+
+<ul class="tl">
+<li><div class="when">02/2026 – günümüz<br>Bremen</div><div><h3>Öğrenci Asistanı</h3><p class="org">BIPS – Leibniz Önleme Araştırmaları ve Epidemiyoloji Enstitüsü</p><p>Dr. Rajini Nagrani ile DataNord-HealthyPlanet projesi. Uydu raster verilerini işliyor, tampon bölge (buffer) temelli maruziyet tahminleri hesaplıyor ve bunları IDEFICS / I.Family kohortlarıyla eşleştiriyorum. R ile analiz ve literatür taraması.</p></div></li>
+<li><div class="when">01/2025 – günümüz</div><div><h3>Kurucu & Yaratıcı Stratejist</h3><p class="org">Zebu Digitals</p><p>İstatistik dersleri ve danışmanlık, dijital ürünler, tasarım ve sosyal medya içeriği üreten yaratıcı stüdyo.</p></div></li>
+<li><div class="when">01/2023 – 08/2023</div><div><h3>Veri Bilimci & İçerik Üreticisi</h3><p class="org">Aigoritma</p><p>Veri bilimi projeleri, ürün dokümantasyonu ve eğitim içerikleri.</p></div></li>
+<li><div class="when">07/2021 – 09/2022<br>İstanbul</div><div><h3>Analitik Danışman & Veri Bilimci</h3><p class="org">Kafein Teknoloji Çözümleri</p><p>SAS ve SAS Viya ile müşterilere yönelik analitik ve makine öğrenmesi projeleri.</p></div></li>
+<li><div class="when">05/2021 – 03/2022</div><div><h3>Veri Bilimci & İçerik Üreticisi</h3><p class="org">Miuul</p><p>Veri bilimi eğitim içerikleri ve projeleri.</p></div></li>
+</ul>
+
+## Eğitim
+
+<ul class="tl">
+<li><div class="when">2025 – günümüz</div><div><h3>Tıbbi Biyometri ve Biyoistatistik Yüksek Lisansı (misafir öğrenci)</h3><p class="org">Bremen Üniversitesi, Almanya</p></div></li>
+<li><div class="when">2024 – günümüz</div><div><h3>İstatistik Yüksek Lisansı</h3><p class="org">Hacettepe Üniversitesi, Ankara</p><p>Tez: <em>Comparison of Statistical Methods for Multi-Omics Data Integration: Prediction of Pathological Lymph Node Involvement in Head and Neck Squamous Cell Carcinoma</em>. Danışmanlar: Prof. Dr. Cem Kadılar ve Dr. Ronja Foraita (BIPS).</p></div></li>
+<li><div class="when">2014 – 2019</div><div><h3>İstatistik Lisans</h3><p class="org">Gazi Üniversitesi, Ankara</p></div></li>
+</ul>
+
+## Yetkinlikler
+
+::: {.cards}
+<div><h3>Araçlar</h3><p>R, Python, SQL, SAS, IBM SPSS, Power BI, Git, Quarto</p></div>
+<div><h3>İstatistik</h3><p>Regresyon ve cezalı modeller, hipotez testleri, A/B testi, yeniden örnekleme ve doğrulama, kalibrasyon</p></div>
+<div><h3>Alanlar</h3><p>Çevre epidemiyolojisi, coğrafi maruziyet ölçümü, çoklu omik, müşteri analitiği</p></div>
+<div><h3>Diller</h3><p>Türkçe (ana dil), İngilizce (akıcı), Almanca (A2)</p></div>
+:::
+
+<div class="callout-zb">
+
+**Tam CV:** Tam CV'mi [e-posta](contact.qmd) ile isteyebilirsiniz. Beni [LinkedIn](https://www.linkedin.com/in/zeynepbudak/) ve [ORCID](https://orcid.org/0000-0001-9620-3897) üzerinden de bulabilirsiniz.
+
+</div>

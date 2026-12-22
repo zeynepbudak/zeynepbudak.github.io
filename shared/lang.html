@@ -1,0 +1,14 @@
+<script>
+// Switches between the English site (root) and the Turkish site (/tr/), keeping the same page.
+document.addEventListener("DOMContentLoaded", () => {
+  const link = document.querySelector('a.nav-link[href$="#lang"]');
+  const meta = document.querySelector('meta[name="quarto:offset"]');
+  if (!link || !meta) return;
+  link.classList.add("lang");
+  const root = new URL(meta.content, location.href).href;      // root of this language's site
+  let page = location.href.slice(root.length).split("#")[0];
+  if (page === "" ) page = "index.html";
+  const isTr = document.documentElement.lang === "tr";
+  link.href = isTr ? new URL("../" + page, root).href : new URL("tr/" + page, root).href;
+});
+</script>

@@ -1,0 +1,13 @@
+---
+title: "Blog"
+subtitle: "İstatistik, veri bilimi ve kariyer üzerine notlar"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  fields: [date, title, description, categories]
+  feed: true
+---
+
+Yazılarım ilk olarak [Medium](https://zeynepbudakyilmaz.medium.com/)'da yayımlandı. Artık hepsini burada da okuyabilirsiniz.

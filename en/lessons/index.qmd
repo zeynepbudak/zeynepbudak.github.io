@@ -1,0 +1,54 @@
+---
+title: "Lessons"
+subtitle: "Learn statistics and data science step by step"
+---
+
+I have taught statistics at bootcamps, written learning content and given private lessons. Here you can find free notes, video lessons, private lessons and digital products.
+
+::: {.pillars}
+<a href="#free-notes"><h3>Free lesson notes</h3><p>Short notes on core statistics and machine learning topics.</p></a>
+<a href="#video-lessons"><h3>Video lessons</h3><p>Short videos that explain one idea at a time.</p></a>
+<a href="#private-lessons"><h3>Private lessons</h3><p>One-to-one online lessons and workshops.</p></a>
+:::
+
+## Free lesson notes {#free-notes}
+
+Start here if you are new to statistics. The notes are in Turkish.
+
+::: {.cards}
+<a href="../blog/posts/istatistikte-temel-kavramlar.qmd"><span class="kind">Statistics 1 · TR</span><h3>İstatistikte temel kavramlar</h3><p>Basic concepts of statistics.</p></a>
+<a href="../blog/posts/veri-turleri-ve-veri-toplama-yontemleri.qmd"><span class="kind">Statistics 2 · TR</span><h3>Veri türleri ve veri toplama yöntemleri</h3><p>Types of data and how we collect them.</p></a>
+<a href="../blog/posts/makine-ogrenmesi-i.qmd"><span class="kind">Machine learning 1 · TR</span><h3>Makine öğrenmesi I</h3><p>An introduction to machine learning.</p></a>
+<a href="../blog/posts/makine-ogrenmesi-ii.qmd"><span class="kind">Machine learning 2 · TR</span><h3>Makine öğrenmesi II</h3><p>Machine learning, part two.</p></a>
+<a href="../blog/posts/bollinger-bantlari.qmd"><span class="kind">Finance · TR</span><h3>Bollinger bantları</h3><p>What Bollinger bands are and how they are built.</p></a>
+<a href="../blog/posts/veri-bilimine-baslarken.qmd"><span class="kind">Career · TR</span><h3>Veri bilimine başlarken</h3><p>Self-study or bootcamp?</p></a>
+:::
+
+Do you want to practise with real code? Every [data project](../projects.qmd) comes with code you can run.
+
+## Video lessons {#video-lessons}
+
+<div class="empty">
+
+New video lessons are being prepared. Subscribe to my [YouTube channel](https://www.youtube.com/@zeynepbudakyilmaz) to get them first.
+
+</div>
+
+## Private lessons {#private-lessons}
+
+::: {.cards}
+<div><h3>Who it is for</h3><p>University students, people writing a thesis and professionals who start working with data.</p></div>
+<div><h3>Topics</h3><p>Descriptive statistics, probability, hypothesis testing, regression, ANOVA, R, Python, SPSS, machine learning basics.</p></div>
+<div><h3>Format</h3><p>Online, one-to-one or in small groups. Workshops for teams. In Turkish or English.</p></div>
+:::
+
+<div class="btns"><a class="main" href="../contact.qmd">Ask about a lesson</a></div>
+
+## Digital products {#digital-products}
+
+Templates, planners and cheat sheets that make studying and working easier.
+
+::: {.cards}
+<div><span class="kind">Shop</span><h3>Etsy shop</h3><p>Notion and Canva templates, planners and cheat sheets.</p><p class="meta">Link coming soon.</p></div>
+<a href="https://buymeacoffee.com/zeynepbudak"><span class="kind">Support</span><h3>Buy me a coffee</h3><p>Did a note help you? You can support new free content here.</p></a>
+:::

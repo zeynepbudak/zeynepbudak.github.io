@@ -1,0 +1,34 @@
+---
+title: "Veri projeleri"
+subtitle: "GitHub'daki açık projeler: kodlar, veri kaynakları ve sonuçlar"
+---
+
+Her projenin soruyu, veriyi, yöntemi ve sonuçları anlatan İngilizce bir README dosyası var.
+
+## Öne çıkan projeler
+
+::: {.cards}
+<a href="https://github.com/zeynepbudak/telco_customer_churn"><span class="kind">Sınıflandırma</span><h3>Müşteri kaybı tahmini</h3><p>Hangi telekom müşterilerinin ayrılacağını tahmin eder.</p><small>Değişken mühendisliği · LightGBM · XGBoost · CatBoost</small></a>
+<a href="https://github.com/zeynepbudak/cltv_prediction"><span class="kind">Müşteri analitiği</span><h3>Müşteri yaşam boyu değeri</h3><p>Her müşterinin gelecekteki değerini tahmin eder.</p><small>BG-NBD · Gamma-Gamma</small></a>
+<a href="https://github.com/zeynepbudak/transaction_count_forecasting"><span class="kind">Zaman serisi</span><h3>İşlem sayısı tahmini</h3><p>Üye işyeri bazında günlük işlem hacmini tahmin eder.</p><small>LightGBM · zaman serisi değişkenleri</small></a>
+<a href="https://github.com/zeynepbudak/amazon_nlp"><span class="kind">NLP</span><h3>Amazon yorum duygu analizi</h3><p>Ürün yorumlarının duygusunu sınıflandırır.</p><small>Metin ön işleme · lojistik regresyon · rastgele orman</small></a>
+<a href="https://github.com/zeynepbudak/hybrid_recommender"><span class="kind">Öneri sistemi</span><h3>Hibrit öneri sistemi</h3><p>Bir kullanıcıya film önerir.</p><small>Kullanıcı ve ürün tabanlı filtreleme</small></a>
+<a href="https://github.com/zeynepbudak/DCGAN"><span class="kind">Derin öğrenme</span><h3>Fashion-MNIST üzerinde DCGAN</h3><p>Yapay giysi görüntüleri üretir.</p><small>Derin evrişimli GAN</small></a>
+:::
+
+## Diğer projeler
+
+::: {.cards}
+<a href="https://github.com/zeynepbudak/ab_test"><h3>A/B testi: teklif stratejileri</h3><small>Hipotez testi</small></a>
+<a href="https://github.com/zeynepbudak/rfm"><h3>RFM ile müşteri segmentasyonu</h3><small>Müşteri analitiği</small></a>
+<a href="https://github.com/zeynepbudak/segmentation_with_unsupervised_learning"><h3>Denetimsiz öğrenme ile segmentasyon</h3><small>K-ortalamalar · hiyerarşik kümeleme</small></a>
+<a href="https://github.com/zeynepbudak/arl_recommender"><h3>Birliktelik kuralı ile öneri</h3><small>Apriori</small></a>
+<a href="https://github.com/zeynepbudak/house_price_prediction"><h3>Ev fiyatı tahmini</h3><small>Regresyon</small></a>
+<a href="https://github.com/zeynepbudak/salary_prediction"><h3>Maaş tahmini</h3><small>Regresyon</small></a>
+<a href="https://github.com/zeynepbudak/diabetes"><h3>Diyabet tahmini</h3><small>Sınıflandırma</small></a>
+<a href="https://github.com/zeynepbudak/talent_scout_classification"><h3>Yetenek avcısı sınıflandırması</h3><small>Sınıflandırma</small></a>
+<a href="https://github.com/zeynepbudak/amazon_sorting_scoring"><h3>Puan ve yorum sıralama</h3><small>Bayesçi ortalama · Wilson skoru</small></a>
+<a href="https://github.com/zeynepbudak/sql_exercises"><h3>SQL alıştırmaları</h3><small>SQL</small></a>
+:::
+
+<p><a href="https://github.com/zeynepbudak">GitHub'daki tüm projeler →</a></p>
